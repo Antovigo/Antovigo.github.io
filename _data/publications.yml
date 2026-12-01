@@ -24,8 +24,9 @@
 - section: biology
   title: "60,000 generations of evolution in perpetual exponential growth"
   authors: "Antoine Vigouroux*, Sadik Yildiz*, Andreas Porse, Harrison Steel & Johan Paulsson"
-  venue: Manuscript coming soon
+  venue: bioRxiv
   year: 2026
+  doi: 10.64898/2026.11.28.767365
   note: "* Equal contribution"
   blurb:
     - "I built autonomous fluidics robots that keep bacteria growing indefinitely, long enough to watch them evolve in real time. I took over a long-term <em>E. coli</em> experiment started by Sadik Yildiz and led the analysis of the evolutionary trajectories over the first 60,000 generations."
