@@ -1,0 +1,6 @@
+{%- for f in include.featured %}
+{%- capture cls %}badge badge-{{ f.style | default: 'featured' }}{% if f.note %} has-tip{% endif %}{% endcapture %}
+{%- capture tip %}{% if f.note %}<span class="tip" role="tooltip">{{ f.note }}</span>{% endif %}{% endcapture %}
+{%- if f.url %} <a class="{{ cls }}" href="{{ f.url }}">{{ f.label }}{{ tip }}</a>
+{%- else %} <span class="{{ cls }}"{% if f.note %} tabindex="0"{% endif %}>{{ f.label }}{{ tip }}</span>{% endif %}
+{%- endfor %}

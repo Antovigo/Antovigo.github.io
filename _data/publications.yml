@@ -1,7 +1,7 @@
 # Selected papers, shown in this order within each section (biology: most recent first).
 # section: ai-safety or biology
 # Your name is bolded automatically. Use * after a name for equal contribution.
-# Optional fields: authors, doi, url, blurb (a list for several paragraphs), note, image (in assets/img), image_alt, image_size (small or large) or image_height (in pixels), caption.
+# Optional fields: authors, doi, url, blurb (a list for several paragraphs), note, featured (badges, same format as in posts.yml), image (in assets/img), image_alt, image_size (small or large) or image_height (in pixels), caption.
 
 - section: ai-safety
   title: "Targeted recovery of weight-space mechanisms from neural networks"
@@ -27,6 +27,10 @@
   venue: bioRxiv
   year: 2026
   doi: 10.64898/2026.11.28.767365
+  featured:
+    - label: Covered in Nature
+      url: https://www.nature.com/articles/d41586-026-04030-x
+      note: "“What the world’s fastest growing bacteria are teaching biologists about evolution”, Nature, Dec 10 2026"
   note: "* Equal contribution"
   blurb:
     - "I built autonomous fluidics robots that keep bacteria growing indefinitely, long enough to watch them evolve in real time. I took over a long-term <em>E. coli</em> experiment started by Sadik Yildiz and led the analysis of the evolutionary trajectories over the first 60,000 generations."

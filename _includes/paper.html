@@ -2,7 +2,7 @@
 {%- capture me_bold -%}<strong>{{ site.author.name }}</strong>{%- endcapture -%}
 {%- if pub.doi %}{% assign href = 'https://doi.org/' | append: pub.doi %}{% else %}{% assign href = pub.url %}{% endif -%}
 <li>
-  <p class="item-title">{% if href %}<a href="{{ href }}">{{ pub.title }}</a>{% else %}<span class="item-title-plain">{{ pub.title }}</span>{% endif %}</p>
+  <p class="item-title">{% if href %}<a href="{{ href }}">{{ pub.title }}</a>{% else %}<span class="item-title-plain">{{ pub.title }}</span>{% endif %}{% include featured.html featured=pub.featured %}</p>
   {%- if pub.authors %}<p class="item-authors">{{ pub.authors | replace: site.author.name, me_bold }}</p>{% endif %}
   <p class="item-meta"><em>{{ pub.venue }}</em>{% if pub.year %}, {{ pub.year }}{% endif %}{% if pub.note %} · {{ pub.note }}{% endif %}</p>
   {%- for para in pub.blurb %}<p class="item-blurb">{{ para }}</p>{% endfor %}
