@@ -169,6 +169,7 @@ section { scroll-margin-top: 64px; } /* clear the sticky tabs */
 
 .badge {
   display: inline-block;
+  white-space: nowrap; /* keep each badge on one line */
   margin-left: 6px;
   padding: 1px 8px;
   border-radius: 999px;
